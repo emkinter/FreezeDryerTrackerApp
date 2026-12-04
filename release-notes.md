@@ -1,7 +1,15 @@
 ---
 layout: default
-title: FreezeDryerTracker 1.1 Release Notes
+title: FreezeDryerTracker Release Notes
 ---
+
+# FreezeDryerTracker 1.1.1
+
+More accurate run times and safer iCloud changes.
+
+- **Run Time Summary** now splits prep, drying, extra drying, and defrost at the right stage times, so phase durations add up correctly. Completed runs without a logged defrost start measure defrost from **Final Dry Complete**.
+- **Turning off iCloud Sync** now waits for any sync in progress to finish, retries automatically when iCloud is temporarily unavailable, and can be canceled while it waits. If it pauses, choose **Retry Turning Off iCloud**.
+- **Settings → Data & Backups → Force Reset iCloud…** erases the app's personal iCloud records and every family dataset you own, then lets you turn on iCloud Sync again to start fresh. Records on this device are kept, sharing ends and old invitations expire, and other synced devices keep their old copies in **Recovery Backups**.
 
 # FreezeDryerTracker 1.1
 

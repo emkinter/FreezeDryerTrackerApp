@@ -30,6 +30,12 @@ If records appear different, first confirm that both devices are using the same 
 
 You can save changes while offline. Keep the app open after reconnecting so pending changes have time to sync. Before reinstalling or troubleshooting with deletion, export a backup of any records that have not appeared on your other devices.
 
+## How do I turn off iCloud or start over in iCloud?
+
+To stop syncing, turn off **iCloud Sync** in Settings and choose **Turn Off iCloud**. Your records are saved on this device first, then your personal and owned family datasets are removed from iCloud. If a sync is still in progress, the app shows **Waiting to turn off iCloud…** and continues automatically; choose **Cancel Turning Off** to keep iCloud on. If turning off pauses, choose **Retry Turning Off iCloud**.
+
+If iCloud data is out of sync and you want a clean start, choose **Settings → Data & Backups → Force Reset iCloud…**. This erases FreezeDryerTracker's personal iCloud records and every family dataset you own, including records that exist only in iCloud. Sharing ends and old invitations expire. Records on this device are kept, and other synced devices keep their old copies in **Recovery Backups**. Turn on iCloud Sync again to upload this device's records. Export a backup first if another device may have records this one doesn't.
+
 ## How do I share with my family?
 
 1. Open **Settings → Family Sharing** and choose **Create Family Dataset**. This copies your personal records into a separate family dataset and keeps your personal records intact.
