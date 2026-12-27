@@ -59,9 +59,9 @@ Keep working offline. Changes save on your device and sync when iCloud is availa
 
 ## A shared notebook for the whole family
 
-Create a family dataset from a copy of your personal records, then invite the people you want to work with. Everyone who joins can view and update the full shared dataset, including dryers, runs, trays, maintenance, inventory, and preferences.
+Combine your records into one family dataset, then invite the people you want to work with. Everyone who joins can view and update the full shared dataset, including dryers, runs, trays, maintenance, inventory, and preferences.
 
-Your personal records stay separate. The owner controls invitations and access, and family members can contribute from their own Apple Accounts on iPhone, iPad, and Mac. Joining uses an iCloud invitation, independently of Apple's purchase-sharing family group.
+When sharing ends, the records return to the owner's personal iCloud storage. The owner controls invitations and access, and family members can contribute from their own Apple Accounts on iPhone, iPad, and Mac. Joining uses an iCloud invitation, independently of Apple's purchase-sharing family group.
 
 [Learn how family sharing works →](support.md#how-do-i-share-with-my-family)
 
@@ -73,7 +73,7 @@ Your personal records stay separate. The owner controls invitations and access, 
 
 ## Keep a copy you control
 
-Export a backup of your currently open dataset to a file you choose. Restore a saved backup when needed. Personal and family datasets can be backed up separately.
+Export a backup of your currently open dataset, and restore a saved backup when needed.
 
 Local use requires no separate app account. iCloud provides synchronization and invitation-based sharing; the app includes no advertising or third-party analytics SDKs.
 

@@ -42,7 +42,7 @@ Update the app on all your devices, and ask family members who share your datase
 
 Sign in to the same Apple Account with iCloud enabled on each device. Make sure you have an internet connection and enough available iCloud storage, then open FreezeDryerTracker and allow time for synchronization. Check the iCloud status shown in Settings.
 
-If records appear different, first confirm that both devices are using the same personal or family dataset. Personal records and a family dataset are separate; they do not continually copy into each other.
+If records appear different, first confirm that both devices are using the same personal or family dataset. Turning on Family Sharing moves your personal records into the family dataset.
 
 You can save changes while offline. Keep the app open after reconnecting so pending changes have time to sync. Before reinstalling or troubleshooting with deletion, export a backup of any records that have not appeared on your other devices.
 
@@ -54,9 +54,9 @@ If iCloud data is out of sync and you want a clean start, choose **Settings → 
 
 ## How do I share with my family?
 
-1. Open **Settings → Family Sharing** and choose **Create Family Dataset**. This copies your personal records into a separate family dataset and keeps your personal records intact.
+1. Open **Settings → Family Sharing** and choose **Create Family Dataset**. This combines the records on your device and in your personal iCloud into one family dataset, then removes the original iCloud copies. A recovery backup stays on your device.
 2. Choose **Manage Sharing** and invite the intended people using Apple's sharing controls.
-3. Recipients open the iCloud invitation and join in FreezeDryerTracker. If needed, paste the invitation into **iCloud Invitation Link** and choose **Open Invitation**.
+3. Recipients open the iCloud invitation and join in FreezeDryerTracker. If needed, paste the invitation into **iCloud Invitation Link** and choose **Open Invitation**. Joining moves the records on their device and in their personal iCloud into the shared dataset, where everyone in it can see them.
 4. On another device for an account that already owns or has joined the dataset, use **Find Family Datasets** to locate it.
 
 Every participant can view and update the whole family dataset, including future records. Membership in Apple's Family Sharing purchase group alone does not grant access; an invitation is required.
@@ -65,15 +65,17 @@ Use **Sync Now** to request a family update. Changes to different records, field
 
 ## How do I stop sharing or return to my personal records?
 
-The owner uses **Manage Sharing** to remove participants or stop sharing. Participants can use Apple's sharing controls to leave.
+If you own the dataset, turn off **Family Sharing** in Settings. All shared records return to your personal iCloud storage, and then sharing ends for everyone. To remove only some people, use **Manage Sharing**.
 
-**Open Personal Dataset** switches your current view; it does not stop sharing or revoke anyone's access. Existing family caches and exported copies can remain on participants' devices. If access is removed, export a backup of any needed local records before removing the app. Ask the owner for a new invitation if you should still have access.
+If you joined someone else's dataset, choose **Leave Family Dataset**. The owner keeps the shared records, and you keep a copy.
+
+**Open Personal Dataset** does the same thing: it ends sharing for everyone if you own the dataset, or leaves it if you joined. It isn't just a change of view. Existing family caches and exported copies can remain on participants' devices. If access is removed, export a backup of any needed local records before removing the app. Ask the owner for a new invitation if you should still have access.
 
 ## How do I back up or restore records?
 
-In Settings, choose **Export Backup…** and save the file somewhere you can find later. The export contains the currently open dataset, so export personal and family datasets separately if you need both. Store backups securely because they may contain serial numbers, notes, and other details you entered.
+In **Settings → Data & Backups**, choose **Export Backup**. The file goes into the FreezeDryerTracker folder in Files on iPhone and iPad; on Mac, choose **Show Backup Folder in Finder**. The export contains the currently open dataset. Store backups securely because they may contain serial numbers, notes, and other details you entered.
 
-Use **Restore from Backup…** to select a saved file. Restoring replaces the current dataset and can synchronize those changes to other devices or family members. Export the current dataset before restoring so you have a copy of it.
+Use **Restore from Backup…** to select a saved file. Only the owner can restore over a family dataset. Restoring replaces the current dataset and can synchronize those changes to other devices or family members. Export the current dataset before restoring so you have a copy of it.
 
 Deleting records also synchronizes to the other devices using that dataset. Removing the app does not necessarily remove data in iCloud or exported backups.
 

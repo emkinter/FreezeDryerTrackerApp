@@ -6,11 +6,9 @@ permalink: /privacy/
 
 # FreezeDryerTracker Privacy Policy
 
-> **Draft for the app owner — not legal advice.** Before publishing, verify that this policy accurately describes the app, any third-party SDKs, and your support practices. Have a legal professional review it. Remove this draft notice only after completing that review.
-
 Last updated: December 27, 2026
 
-FreezeDryerTracker is developed by Ekkehard Koch. This policy describes how information is handled when you use FreezeDryerTracker on iPhone, iPad, or Mac, use its iCloud features, or contact support.
+FreezeDryerTracker is developed by Ekkehard Koch. This policy describes how information is handled when you use FreezeDryerTracker on iPhone, iPad, Mac, or Apple Watch, use its iCloud features, or contact support.
 
 ## Information you enter
 
@@ -27,7 +25,7 @@ These records support the app's logging, calculations, inventory, backup, and sy
 
 The app saves records locally on your device using Apple's SwiftData framework. It can be used locally without creating a separate app account.
 
-When iCloud is available, personal records and supported preferences synchronize through Apple's CloudKit service under your Apple Account. This lets you access them on your other devices signed in to the same account. Local changes can be saved offline and synchronized when iCloud becomes available.
+When **iCloud Sync** is on and iCloud is available, personal records and supported preferences synchronize through Apple's CloudKit service under your Apple Account. This lets you access them on your other devices signed in to the same account. Local changes can be saved offline and synchronized when iCloud becomes available. Turning iCloud Sync off keeps a copy on your device and removes your personal and owned family datasets from iCloud.
 
 CloudKit account and record identifiers are used to locate data, manage access to shared datasets, and keep local caches associated with the appropriate account. The app does not ask for or receive your Apple Account password. There is no separate developer-operated server receiving your app records.
 
@@ -45,15 +43,15 @@ The app adds details of your runs and inventory, such as names, tray contents, n
 
 Family sharing is optional and uses Apple's CloudKit invitations. It is not enabled automatically by belonging to an Apple Family Sharing purchase group.
 
-Creating a family dataset copies your current personal dataset into a separate shared dataset. The original personal dataset remains separate. People who accept an invitation can view and edit the entire shared dataset, including freeze dryers, runs, trays, maintenance, inventory, preferences, and records added later. Sharing is not limited to selected records or read-only access.
+Creating a family dataset combines the records on your device, your personal iCloud records, and any family datasets you already own into one shared dataset. After the shared dataset is verified, the original iCloud copies are removed. If you join or open someone else's dataset, your current device and personal iCloud records are moved into it, where its owner and members can see them. A recovery backup is saved on your device first. People who accept an invitation can view and edit the entire shared dataset, including freeze dryers, runs, trays, maintenance, inventory, preferences, and records added later. Sharing is not limited to selected records or read-only access.
 
-The owner can manage participants or stop sharing through **Manage Sharing**. Opening your personal dataset does not stop sharing or remove anyone's access. Removing access does not retract copies, exported backups, or cached information that participants already have. Local family caches may remain on devices after access ends.
+The owner can manage participants or stop sharing through **Manage Sharing**. If the owner turns off Family Sharing or opens their personal dataset, all shared records return to the owner's personal iCloud storage and sharing ends for everyone. A member who leaves keeps a copy on their device, and the owner keeps the shared dataset. Removing access does not retract copies, exported backups, or cached information that participants already have. Local family caches may remain on devices after access ends.
 
 ## Backups and files you choose to share
 
-**Export Backup…** saves a file containing the currently open dataset to a location you choose. If you select a cloud drive or share that file, the destination service or recipient receives it. Exported backups are separate from the app's iCloud synchronization and remain wherever you save or share them until you remove them.
+**Export Backup** saves a file containing the currently open dataset in the FreezeDryerTracker backup folder on your device. If you move it to a cloud drive or share it, the destination service or recipient receives it. Exported backups are separate from the app's iCloud synchronization and remain wherever you save or share them until you remove them.
 
-**Restore from Backup…** replaces the currently open dataset. Changes to an iCloud-synchronized or family dataset may then propagate to other devices or participants. Protect backup files and share them only with intended recipients.
+**Restore from Backup…** replaces the currently open dataset. Changes to an iCloud-synchronized or family dataset may then propagate to other devices or participants. Protect backup files and share them only with intended recipients. The app also keeps **Recovery Backups** on your device when it moves data or resolves sync conflicts.
 
 ## Support messages
 
@@ -65,7 +63,7 @@ Please send only what is needed to describe the problem. Do not send your Apple 
 
 The app does not include advertising, third-party analytics, third-party crash-reporting SDKs, or cross-app tracking. We do not sell app records or use them for advertising. The app does not request access to contacts, location, microphone, or health data. Apple may separately process service and diagnostic information according to your device settings and Apple's policies.
 
-Optional manufacturer links, including Harvest Right product links, open external websites in your default browser. Those sites apply their own privacy policies. If these support pages are hosted on GitHub Pages, GitHub may process visitor information under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The app does not upload your dataset to GitHub.
+Optional manufacturer links, including Harvest Right product links, open external websites in your default browser. Those sites apply their own privacy policies. These support pages are hosted by GitHub, which may process visitor information under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The app does not upload your dataset to GitHub.
 
 ## Retention and your choices
 
