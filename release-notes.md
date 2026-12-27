@@ -1,6 +1,6 @@
 ---
 layout: default
-title: FreezeDryerTracker Release Notes
+title: What’s New
 ---
 
 # FreezeDryerTracker 1.1.2
@@ -45,5 +45,3 @@ Follow active batches at a glance, log each stage to the second, and keep a port
 - Choose local storage, personal iCloud sync, or a shared family dataset. Sync recovery handles interrupted transfers, and owners can manage duplicate datasets or replace their shared iCloud data with the device copy.
 - **Settings → Data & Backups** exports JSON backups, imports missing records, and restores a backup over the open dataset. New exports go into the **FreezeDryerTracker** folder in Files on iPhone and iPad. On Mac, choose **Show Backup Folder in Finder**.
 - **Reset All Data** erases app records and recovery backups from the device and removes personal iCloud records after confirmation. Only the person who created a family dataset can erase it for everyone.
-
-[Get help](support.md) · [Privacy policy](privacy.md)

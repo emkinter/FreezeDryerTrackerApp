@@ -80,5 +80,3 @@ This policy may be updated as the app or its data practices change. The date abo
 Developer: Ekkehard Koch
 
 Privacy and support contact: [emkinter@me.com](mailto:emkinter@me.com)
-
-[Support](support.md) · [Home](index.md)

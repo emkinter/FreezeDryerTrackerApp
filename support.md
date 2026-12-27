@@ -84,5 +84,3 @@ Deleting records also synchronizes to the other devices using that dataset. Remo
 FreezeDryerTracker records information you enter; it does not control or automatically monitor the machine. Electricity costs, shelf life, and best-by dates are estimates based on your inputs. Follow your equipment manufacturer's instructions and appropriate food-safety guidance when deciding whether food is fully dried and safe to store.
 
 Manufacturer links open product pages in your default browser. For equipment repairs or product questions, contact the manufacturer directly.
-
-[Privacy policy](privacy.md) · [Home](index.md)
