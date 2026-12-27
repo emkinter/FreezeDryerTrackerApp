@@ -22,6 +22,22 @@ Add a freeze dryer and enter its manufacturer, model, size, and default empty-tr
 
 Use maintenance records for servicing and inventory for packaged food and storage details. Choose your weight unit and default electricity rate in Settings.
 
+## How do I use Siri, Shortcuts, and Spotlight?
+
+Include the app's name when you speak to Siri:
+
+- “How's my run in FreezeDryerTracker” gives the current step, time running, and estimated drying finish when available.
+- “Log the next step in FreezeDryerTracker” or “Log Drying Started in FreezeDryerTracker” records the current time. If more than one run is active, Siri asks which one. If the step already has a time, Siri asks before replacing it.
+- “Show a run in FreezeDryerTracker” opens a run you choose.
+
+The same actions are in the Shortcuts app. To find a run or an inventory item, search for its name in Spotlight. Results come from the dataset you have open.
+
+## What is Vacuum Freezing?
+
+Vacuum Freezing is an optional stage between **Freezing Started** and **Drying Started**, added in version 1.1.2. Skip it if your freeze dryer doesn't show it. Its time counts as part of pre-freeze.
+
+Update the app on all your devices, and ask family members who share your dataset to update too. Older versions don't recognize this stage and can remove its time when they sync the same run.
+
 ## How do I sync my own devices?
 
 Sign in to the same Apple Account with iCloud enabled on each device. Make sure you have an internet connection and enough available iCloud storage, then open FreezeDryerTracker and allow time for synchronization. Check the iCloud status shown in Settings.

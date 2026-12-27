@@ -3,6 +3,18 @@ layout: default
 title: FreezeDryerTracker Release Notes
 ---
 
+# FreezeDryerTracker 1.1.2
+
+A Vacuum Freezing step, Siri phrases, and Spotlight search.
+
+- **Vacuum Freezing** is a new stage between **Freezing Started** and **Drying Started**. Log it in the Time Log or on Apple Watch, and see it in the Run Status widget. Panel photos recognize it too. Its time counts as part of pre-freeze.
+- **Siri** can check a run or log a step. Try “How's my run in FreezeDryerTracker” or “Log the next step in FreezeDryerTracker.” The same actions are available in Shortcuts. [See what you can say](support.md#how-do-i-use-siri-shortcuts-and-spotlight).
+- **Spotlight** finds your runs and inventory, and opens a run right from the results.
+- **Tray weights** are easier to enter on iPhone and iPad with a keypad that includes math keys. The app explains why a net weight or water removed can't be calculated, and can fill in missing empty tray weights with your dryer's default.
+- Fixed a crash when using the app's Shortcuts actions.
+
+If you use iCloud Sync or Family Sharing, update the app on every device so Vacuum Freezing times are kept when your data syncs.
+
 # FreezeDryerTracker 1.1.1
 
 More accurate run times and safer iCloud changes.

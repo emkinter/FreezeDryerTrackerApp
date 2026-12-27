@@ -8,7 +8,7 @@ Keep your freeze-drying routine organized with one place for your dryers, batche
 
 **For iPhone, iPad, and Mac · iCloud sync · Shared family datasets**
 
-[Explore the features](#make-every-batch-easier-to-follow) · [Get started](#your-first-batch-in-three-steps) · [What’s new in 1.1.1](release-notes.md) · [Get help](support.md)
+[Explore the features](#make-every-batch-easier-to-follow) · [Get started](#your-first-batch-in-three-steps) · [What’s new in 1.1.2](release-notes.md) · [Get help](support.md)
 
 ## A closer look
 
@@ -24,7 +24,11 @@ Manage one machine or several. Keep manufacturer and model details, tray counts,
 
 ### Keep the details that make a batch repeatable
 
-Log batch numbers, start and finish times, drying stages, extra-dry cycles, and defrosts. Add preparation notes, quality ratings, and error notes so the details are there when you return to a favorite food or troubleshoot a run.
+Log batch numbers, start and finish times, freezing and drying stages, extra-dry cycles, and defrosts. Add preparation notes, quality ratings, and error notes so the details are there when you return to a favorite food or troubleshoot a run.
+
+### Ask Siri, or search in Spotlight
+
+Check on a run or log its next step with Siri or Shortcuts. Find runs and stored food in Spotlight.
 
 ### Work through trays without losing your place
 

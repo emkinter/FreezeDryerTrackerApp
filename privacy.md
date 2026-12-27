@@ -8,7 +8,7 @@ permalink: /privacy/
 
 > **Draft for the app owner — not legal advice.** Before publishing, verify that this policy accurately describes the app, any third-party SDKs, and your support practices. Have a legal professional review it. Remove this draft notice only after completing that review.
 
-Last updated: November 12, 2026
+Last updated: December 27, 2026
 
 FreezeDryerTracker is developed by Ekkehard Koch. This policy describes how information is handled when you use FreezeDryerTracker on iPhone, iPad, or Mac, use its iCloud features, or contact support.
 
@@ -33,6 +33,14 @@ CloudKit account and record identifiers are used to locate data, manage access t
 
 Apple operates iCloud and handles information under its own terms and [privacy policy](https://www.apple.com/legal/privacy/). Cloud storage and availability depend on your Apple Account, settings, and Apple's service.
 
+## Camera and panel photos
+
+You can take or choose a photo of your freeze dryer's panel to help fill in a stage time. The app asks for camera access only for this. The photo is read on your device and is not saved or uploaded by the app. When you choose an existing photo, the app receives only the photo you pick.
+
+## Siri, Shortcuts, and Spotlight
+
+The app adds details of your runs and inventory, such as names, tray contents, notes, and storage locations, to your device's Spotlight index so you can search for them. It also makes them available to Siri, Shortcuts, and Apple Intelligence. This includes records from a family dataset while it is open. Apple handles Siri requests under its own privacy policy, and you can manage Siri and search access for the app in your device's settings.
+
 ## Optional family dataset sharing
 
 Family sharing is optional and uses Apple's CloudKit invitations. It is not enabled automatically by belonging to an Apple Family Sharing purchase group.
@@ -55,7 +63,7 @@ Please send only what is needed to describe the problem. Do not send your Apple 
 
 ## Advertising, analytics, and external websites
 
-The app does not include advertising, third-party analytics, third-party crash-reporting SDKs, or cross-app tracking. We do not sell app records or use them for advertising. The app does not request access to contacts, location, photos, microphone, or health data. Apple may separately process service and diagnostic information according to your device settings and Apple's policies.
+The app does not include advertising, third-party analytics, third-party crash-reporting SDKs, or cross-app tracking. We do not sell app records or use them for advertising. The app does not request access to contacts, location, microphone, or health data. Apple may separately process service and diagnostic information according to your device settings and Apple's policies.
 
 Optional manufacturer links, including Harvest Right product links, open external websites in your default browser. Those sites apply their own privacy policies. If these support pages are hosted on GitHub Pages, GitHub may process visitor information under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The app does not upload your dataset to GitHub.
 
