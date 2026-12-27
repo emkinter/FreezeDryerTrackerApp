@@ -13,6 +13,8 @@ Keep your freeze-drying routine organized with one place for your dryers, batche
 
 **For iPhone, iPad, and Mac · iCloud sync · Shared family datasets**
 
+### [Download on the App Store](https://apps.apple.com/app/id6763635142)
+
 [Explore the features](#make-every-batch-easier-to-follow) · [Get started](#your-first-batch-in-three-steps) · [What’s new in 1.1.2](release-notes.md) · [Get help](support.md)
 
 ## A closer look
@@ -83,6 +85,6 @@ Local use requires no separate app account. iCloud provides synchronization and 
 
 Questions, ideas, or a batch-tracking problem? Visit the [support page](support.md) or email [emkinter@me.com](mailto:emkinter@me.com).
 
-Requires iOS 26, iPadOS 26, or macOS 26 or later. iCloud features require an Apple Account and available iCloud storage.
+[Get FreezeDryerTracker on the App Store](https://apps.apple.com/app/id6763635142). Requires iOS 26, iPadOS 26, or macOS 26 or later. iCloud features require an Apple Account and available iCloud storage.
 
 FreezeDryerTracker is a manual logging app. Electricity costs and best-by dates are estimates; follow your manufacturer's instructions and appropriate food-safety guidance.
